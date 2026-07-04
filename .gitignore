@@ -1,0 +1,16 @@
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Terraform CLI configuration
+.terraform.lock.hcl
+
+# Local environment files
+.env
+.env.*
+
+# OS files
+.DS_Store
